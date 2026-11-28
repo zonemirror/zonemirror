@@ -4,7 +4,7 @@ SHELL := /bin/bash
 
 help:
 	@echo "make install         Install composer + npm deps"
-	@echo "make hooks           Enable versioned git hooks under .githooks/ (pre-commit lint)"
+	@echo "make hooks           Install the lefthook git hooks (pre-commit lint)"
 	@echo "make check           Lint + phpstan + phpunit (CI gate)"
 	@echo "make test            Run PHPUnit"
 	@echo "make analyse         Run PHPStan"
@@ -12,7 +12,7 @@ help:
 	@echo "make dist            Build release tarball under dist/"
 
 hooks:
-	git config core.hooksPath .githooks
+	npx lefthook install
 	@echo "Git hooks enabled. Pre-commit will run php-cs-fixer + prettier."
 	@echo "Skip on a single commit with: git commit --no-verify"
 

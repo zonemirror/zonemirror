@@ -1,0 +1,16 @@
+# Mirrors the lint gates CI enforces. Skip once with: git commit --no-verify
+# Install once per clone: make hooks
+pre-commit:
+  commands:
+    php-cs-fixer:
+      run: |
+        if [ -f composer.json ] && command -v composer >/dev/null 2>&1; then
+          echo "→ php-cs-fixer (dry-run)"
+          composer run -q lint:php || { echo "✗ php-cs-fixer failed. Fix with: composer run format:php" >&2; exit 1; }
+        fi
+    prettier:
+      run: |
+        if [ -f package.json ] && command -v npm >/dev/null 2>&1; then
+          echo "→ prettier --check"
+          npm run -s lint:prettier || { echo "✗ Prettier failed. Fix with: npm run format:prettier" >&2; exit 1; }
+        fi

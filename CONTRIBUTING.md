@@ -30,7 +30,7 @@ CI runs the same commands on PHP 8.2, 8.3, and 8.4.
 
 ### Pre-commit hook (recommended)
 
-Enable the versioned git hook once per clone so formatting failures are caught locally before they
+Install the lefthook git hook once per clone so formatting failures are caught locally before they
 reach CI:
 
 ```bash
