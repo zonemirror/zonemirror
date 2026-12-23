@@ -18,3 +18,5 @@ plugin/**/*.min.js
 
 
 .serena/
+todo/
+TODO_HISTORY_INDEX.jsonl

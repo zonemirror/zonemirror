@@ -1,0 +1,17 @@
+{
+  "tadu": 2,
+  "id": "t-5afaee2d-9951-433a-8aab-270f34eaab7f",
+  "title": "Drop the stale Test (PHP 8.1) required check from branch protection",
+  "state": "pending",
+  "category": "ci",
+  "type": "maintenance",
+  "priority": "normal",
+  "kind": "decision",
+  "created": "2026-12-23",
+  "notes": [
+    "2026-12-23: main's branch protection still requires 'Test (PHP 8.1)', which CI no longer produces since 076bdce, so a pull request can never satisfy it. The smallest step is to replace it with a check the current matrix does produce; this changes repository settings, so the owner decides."
+  ],
+  "done_when": [
+    "Every required check on main is one that CI produces."
+  ]
+}
