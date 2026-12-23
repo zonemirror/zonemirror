@@ -1,0 +1,6 @@
+{
+  "npm:adoption": {
+    "reason": "PHP project: npm only runs Prettier over the CSS, JSON and Markdown. PHPStan, PHP-CS-Fixer and PHPUnit check the code.",
+    "expires": "2027-06-30"
+  }
+}
