@@ -13,5 +13,7 @@
   ],
   "closed": "2026-11-17",
   "result": "<!-- daily-tasks:COMMIT_FAIL --> **COMMIT_FAIL** (first seen 2026-09-12, last seen",
-  "evidence": ["legacy item migrated to format 2 without a recorded evidence"]
+  "evidence": [
+    "legacy item migrated to format 2 without a recorded evidence"
+  ]
 }
