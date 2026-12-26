@@ -4,12 +4,20 @@
   "title": "Dependabot #3 `actions/setup-node` 6 to 7",
   "state": "pending",
   "category": "routed-from-p-todo-md-2026-10-03",
-  "type": "untriaged",
-  "priority": "untriaged",
+  "type": "chore",
+  "priority": "normal",
+  "kind": "task",
+  "labels": [
+    "dependency-audit"
+  ],
   "notes": [
     "open since 2026-07-16 (review requested), still",
     "",
     "    open 2026-10-03. Merge or close. Split out of a cross-repo Dependabot line in `~/p/TODO.md`.",
-    "2026-11-27 mail pass: GitHub (notifications@github.com, 2026-11-26 23:14 UTC) \"@dependabot requested your review on: zonemirror/zonemirror#5 composer: update phpunit/phpunit requirement from ^11.5 to ^13.4 as a code owner\"; review Dependabot #3 and #5 together."
+    "2026-11-27 mail pass: GitHub (notifications@github.com, 2026-11-26 23:14 UTC) \"@dependabot requested your review on: zonemirror/zonemirror#5 composer: update phpunit/phpunit requirement from ^11.5 to ^13.4 as a code owner\"; review Dependabot #3 and #5 together.",
+    "2026-12-26: The local CI workflow already pins setup-node v7.2.0 at .github/workflows/ci.yml:65. Check the disposition of PRs #3 and #5 before attempting a version change."
+  ],
+  "done_when": [
+    "Compare resolved versions and advisory results before and after the change, then record the affected build or test outcome."
   ]
 }
